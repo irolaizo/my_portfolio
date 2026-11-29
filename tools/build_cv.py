@@ -37,7 +37,8 @@ CV = {
   langs=[('Castellano', 'Nativo'), ('Euskera', 'Nativo · C1'), ('Inglés', 'B2 · C1 en dic.'), ('Sueco', 'A2')],
   edu=[('Doctorado en Comunicación', 'UPV/EHU · en curso · IA · tiempo parcial'), ('Máster en Comunicación Social', 'UPV/EHU · 2025'),
        ('Grado en Publicidad y RR. PP.', 'UPV/EHU · 2025 · Erasmus+ Noruega'), ('Grado en Periodismo', 'UPV/EHU · 2022')],
-  courses=[('Microcredencial en IA para creación de contenidos y community managers', 'UPV/EHU · 2026'),
+  courses=[('Fundamentals AI', 'VASS University · 2026 · 90 h'),
+           ('Microcredencial en IA para creación de contenidos y community managers', 'UPV/EHU · 2026'),
            ('Community Manager: herramientas, analítica e informes', 'Lanbide · 2025 · 100 h'),
            ('Bases de programación en C', '42 Urduliz · 2023 – 2025')],
 ),
@@ -71,7 +72,8 @@ CV = {
   langs=[('Euskara', 'Ama-hizkuntza · C1'), ('Gaztelania', 'Ama-hizkuntza'), ('Ingelesa', 'B2 · C1 abenduan'), ('Suediera', 'A2')],
   edu=[('Komunikazioko doktoretza', 'UPV/EHU · abian · IA · lanaldi partziala'), ('Gizarte Komunikazioko Masterra', 'UPV/EHU · 2025'),
        ('Publizitatea eta HHPP gradua', 'UPV/EHU · 2025 · Erasmus+ Norvegia'), ('Kazetaritza gradua', 'UPV/EHU · 2022')],
-  courses=[('Unibertsitateko mikrokredentziala: IA edukiak sortzeko eta community managerrentzat', 'UPV/EHU · 2026'),
+  courses=[('Fundamentals AI', 'VASS University · 2026 · 90 ordu'),
+           ('Mikrokredentziala: IA edukiak sortzeko eta community managerrentzat', 'UPV/EHU · 2026'),
            ('Community manager: tresnak, analitika eta txostenak', 'Lanbide · 2025 · 100 ordu'),
            ('C programazioaren oinarriak', '42 Urduliz · 2023 – 2025')],
 ),
@@ -105,7 +107,8 @@ CV = {
   langs=[('Spanish', 'Native'), ('Basque', 'Native · C1'), ('English', 'B2 · C1 exam Dec'), ('Swedish', 'A2')],
   edu=[('PhD candidate, Communication', 'UPV/EHU · in progress · AI · part-time'), ('MA Social Communication', 'UPV/EHU · 2025'),
        ('BA Advertising & PR', 'UPV/EHU · 2025 · Erasmus+ Norway'), ('BA Journalism', 'UPV/EHU · 2022')],
-  courses=[('University micro-credential: AI for content creation and community managers', 'UPV/EHU · 2026'),
+  courses=[('Fundamentals AI', 'VASS University · 2026 · 90 h'),
+           ('Micro-credential: AI for content creation and community managers', 'UPV/EHU · 2026'),
            ('Community manager: tools, analytics and reporting', 'Lanbide · 2025 · 100 h'),
            ('Basics of C programming', '42 Urduliz · 2023 – 2025')],
 ),
@@ -139,7 +142,8 @@ CV = {
   langs=[('Spanska', 'Modersmål'), ('Baskiska', 'Modersmål · C1'), ('Engelska', 'B2 · C1-prov i dec.'), ('Svenska', 'A2 · SFI kurs C')],
   edu=[('Doktorand i kommunikation', 'UPV/EHU · pågående · AI · deltid'), ('Master i social kommunikation', 'UPV/EHU · 2025'),
        ('Kandidat i reklam och PR', 'UPV/EHU · 2025 · Erasmus+ Norge'), ('Kandidat i journalistik', 'UPV/EHU · 2022')],
-  courses=[('Mikromeritering: AI för innehållsskapande och community managers', 'UPV/EHU · 2026'),
+  courses=[('Fundamentals AI', 'VASS University · 2026 · 90 timmar'),
+           ('Mikromeritering: AI för innehållsskapande och community managers', 'UPV/EHU · 2026'),
            ('Community manager: verktyg, analys och rapporter', 'Lanbide · 2025 · 100 timmar'),
            ('Grunderna i C-programmering', '42 Urduliz · 2023 – 2025')],
 ),
@@ -172,7 +176,7 @@ li::marker { color: #B8296A; }
 .list li { margin-bottom: 1mm; }
 .lang { display: grid; grid-template-columns: 1fr auto; row-gap: .9mm; }
 .lang b { font-weight: 600; }
-.ed { margin-bottom: 1.9mm; }
+.ed { margin-bottom: 1.2mm; }
 .ed b { display: block; font-weight: 600; line-height: 1.25; }
 .ed span { color: #7A5566; font-size: 8pt; }
 """

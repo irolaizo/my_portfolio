@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es" class="acad">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iratxe Olaizola · Fundamentos de IA</title>
+<meta name="description" content="Mi resumen del curso Fundamentals AI de VASS University (90 horas, 2026): qué es la IA, su historia, Machine Learning, IA generativa, agentes, Python, datos y casos de uso.">
+<link rel="canonical" href="https://iratxeolaizolavargas.com/fundamentos-ia/">
+<meta property="og:title" content="Iratxe Olaizola · Fundamentos de IA">
+<meta property="og:description" content="90 horas de IA explicadas a mi manera: de Alan Turing a los agentes.">
+<meta property="og:image" content="https://iratxeolaizolavargas.com/assets/og-acad.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avatar ilustrado de Iratxe Olaizola">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://iratxeolaizolavargas.com/fundamentos-ia/">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://iratxeolaizolavargas.com/assets/og-acad.jpg">
+<meta name="theme-color" content="#5FD790">
+<link rel="stylesheet" href="../css/avatar.css?v=20261129">
+<link rel="stylesheet" href="../css/style.css?v=20261129">
+</head>
+<body data-page="acad" data-root="../">
+
+<a class="skip" href="#temario" data-i="skip">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-ring"><span class="cursor-label"></span></span></div>
+
+<!-- ===== Navegación ===== -->
+<header class="nav">
+  <a href="../" class="nav-logo" aria-label="Inicio" data-keep-lang>Iratxe<span>.</span></a>
+  <nav class="nav-links" id="menu" aria-label="Menú principal">
+    <a href="#temario" data-i="f.nav.mods">Temario</a>
+    <a href="#capas" data-i="f.nav.layers">Capas de la IA</a>
+    <a href="#tipos" data-i="f.nav.types">Tipos de IA</a>
+    <a href="#diploma" data-i="f.nav.cert">Diploma</a>
+    <a href="../cv-academico/" class="nav-switch" data-keep-lang data-i="nav.toAcad">CV académico</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button>
+    <button type="button" data-lang="eu" aria-pressed="false">EU</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-lang="sv" aria-pressed="false">SV</button>
+  </div>
+  <button class="nav-burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr" data-i="nav.menu">Menú</span></button>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="hero-shapes" aria-hidden="true">
+    <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span><span class="shape s4"></span>
+  </div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="job-badge"><span class="dot" aria-hidden="true"></span><span data-i="f.hero.badge">Formación complementaria · VASS University · 2026</span></p>
+      <p class="hand hero-hi" data-i="f.hero.hi">Lo que aprendí en</p>
+      <h1 class="hero-name" aria-label="Fundamentos de IA">
+        <span class="line" data-split data-i="f.hero.l1">Fundamentos</span>
+        <span class="line" data-split data-i="f.hero.l2">de IA</span>
+      </h1>
+      <p class="hero-role">
+        <span data-i="f.hero.role">90 horas sobre</span>
+        <span class="rotator" aria-live="polite"><span class="rot-word">qué es la IA</span></span>
+      </p>
+      <p class="hero-lead" data-i="f.hero.lead">De octubre a diciembre de 2026 hice el curso Fundamentals AI de VASS University, con Lanbide y Fundación VASS. Investigo la IA en la comunicación y quería entender bien la parte técnica. Aquí va mi resumen, con mis palabras.</p>
+      <div class="hero-cta">
+        <a href="#temario" class="btn btn-ink magnetic" data-i="f.hero.cta1">Ver el resumen</a>
+        <button type="button" class="btn btn-ghost magnetic" data-open="certvass" data-i="f.hero.cta2">Ver el diploma</button>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="orbit" aria-hidden="true">
+        <span class="orb o1">ML</span><span class="orb o2">Python</span><span class="orb o3">IA</span><span class="orb o4">Gemini</span>
+      </div>
+      <div class="avatar" id="heroAvatar" tabindex="0" role="button" aria-label="Avatar de Iratxe con toga y birrete. Haz clic para lanzar el birrete.">
+        <div class="bubble hide" aria-live="polite"><span class="bubble-text"></span></div>
+      </div>
+      <p class="hand hero-hint" data-i="a.hero.hint">mueve el ratón… y haz clic para lanzar el birrete</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Cinta ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Machine Learning</span><i></i><span>Deep Learning</span><i></i><span>IA generativa</span><i></i><span>Agentes</span><i></i><span>NLP</span><i></i><span>Python</span><i></i><span>NumPy</span><i></i><span>Pandas</span><i></i><span>Gemini</span><i></i><span>Adimen artifiziala</span><i></i>
+  </div>
+</div>
+
+<!-- ===== Temario ===== -->
+<section class="fia-sec" id="temario">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.mods.title">El temario</h2>
+    <p class="lead" data-i="f.mods.lead">Cinco módulos y 90 horas: de la teoría a escribir mis primeras líneas de Python.</p>
+    <ol class="fia-mods">
+      <li><span class="fia-n">0</span><h3 data-i="f.m0.t">IA generativa en la práctica</h3><p data-i="f.m0.p">Qué es la IA generativa y cómo sacarle partido en el día a día, con Gemini.</p></li>
+      <li><span class="fia-n">1</span><h3 data-i="f.m1.t">Fundamentos de la IA</h3><p data-i="f.m1.p">Definición, historia, tipos de IA y las piezas de cualquier proyecto.</p></li>
+      <li><span class="fia-n">2</span><h3 data-i="f.m2.t">Programación con Python</h3><p data-i="f.m2.p">Estructuras, sintaxis y lógica básica para empezar a programar.</p></li>
+      <li><span class="fia-n">3</span><h3 data-i="f.m3.t">Estadística y datos</h3><p data-i="f.m3.p">Probabilidad, estadística y análisis de datos numéricos con NumPy y Pandas.</p></li>
+      <li><span class="fia-n">4</span><h3 data-i="f.m4.t">Machine Learning</h3><p data-i="f.m4.p">Preparar los datos e implementar modelos de aprendizaje automático.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== Qué es la IA ===== -->
+<section class="fia-sec" id="que-es">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.what.title">¿Qué es la IA?</h2>
+    <p class="lead" data-i="f.what.lead">Una rama de la informática que intenta imitar el comportamiento inteligente de las personas. La clave: no se programa cada regla, el sistema aprende. Y lo hace en cuatro pasos.</p>
+    <ol class="fia-steps">
+      <li><b>01</b><h3 data-i="f.w1.t">Percibir</h3><p data-i="f.w1.p">Recoge datos del mundo: texto, sensores, imágenes, clics.</p></li>
+      <li><b>02</b><h3 data-i="f.w2.t">Aprender</h3><p data-i="f.w2.p">Busca patrones en esos datos y los convierte en conocimiento.</p></li>
+      <li><b>03</b><h3 data-i="f.w3.t">Razonar</h3><p data-i="f.w3.p">Pasa del «qué» al «por qué»: entiende la lógica del patrón.</p></li>
+      <li><b>04</b><h3 data-i="f.w4.t">Decidir</h3><p data-i="f.w4.p">Lo convierte todo en una acción concreta.</p></li>
+    </ol>
+    <p class="hand fia-note" data-i="f.what.note">ya la usamos a diario: el altavoz que entiende lo que le pides, Netflix o Spotify cuando te recomiendan algo…</p>
+  </div>
+</section>
+
+<!-- ===== Historia ===== -->
+<section class="path" id="historia">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.hist.title">Un poco de historia</h2>
+    <p class="lead" data-i="f.hist.lead">Por qué estamos donde estamos.</p>
+  </div>
+  <div class="wrap timeline">
+    <svg class="tl-line" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 20 1000"><path d="M10 0 C 20 120, 0 240, 10 360 S 20 600, 10 720 S 0 900, 10 1000"/></svg>
+    <ol>
+      <li><time>1950</time><div><h3 data-i="f.h1.t">Nace la IA</h3><p data-i="f.h1.p">Alan Turing propone su famoso test. En 1956, en Dartmouth, John McCarthy y otros expertos bautizan la «inteligencia artificial» y ponen las bases teóricas que seguimos usando.</p></div></li>
+      <li><time>1968</time><div><h3 data-i="f.h2.t">La ciencia ficción marca el camino</h3><p data-i="f.h2.p"><i>2001: Una odisea del espacio</i>. La imaginación y la técnica avanzan en paralelo: el cine enseña adónde se quiere llegar.</p></div></li>
+      <li><time>1980</time><div><h3 data-i="f.h3.t">El invierno de la IA</h3><p data-i="f.h3.p">Las expectativas van muy por delante de los resultados. Se congela la inversión y la investigación se frena.</p></div></li>
+      <li><time>1997</time><div><h3 data-i="f.h4.t">Deep Blue gana a Kasparov</h3><p data-i="f.h4.p">El ordenador de IBM vence al campeón del mundo de ajedrez. Los juegos, con reglas claras, sirven para medir la inteligencia de una máquina.</p></div></li>
+      <li class="now"><time>2010</time><div><h3 data-i="f.h5.t">Big Data y la explosión actual</h3><p data-i="f.h5.p">Por fin coinciden tres cosas: muchísimos datos, buenas técnicas y potencia de cálculo (GPU y nube). De ahí sale la revolución que vivimos hoy.</p></div></li>
+    </ol>
+    <p class="tl-year" aria-hidden="true"><span>1950</span></p>
+  </div>
+</section>
+
+<!-- ===== Capas ===== -->
+<section class="fia-sec" id="capas">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.lay.title">Las capas de la IA</h2>
+    <p class="lead" data-i="f.lay.lead">Como unas matrioskas: cada capa está dentro de la anterior.</p>
+    <div class="fia-layers">
+      <div class="fia-nest-wrap">
+        <span class="fia-nest n1" data-k="ia" role="button" tabindex="0"><span data-i="f.l.ia">Inteligencia artificial</span>
+          <span class="fia-nest n2" data-k="ml" role="button" tabindex="0"><span>Machine Learning</span>
+            <span class="fia-nest n3" data-k="dl" role="button" tabindex="0"><span>Deep Learning</span>
+              <span class="fia-nest n4" data-k="gen" role="button" tabindex="0"><span data-i="f.l.gen">IA generativa</span></span>
+            </span>
+          </span>
+        </span>
+        <p class="hand fia-hint" data-i="f.lay.hint">toca cada capa</p>
+      </div>
+      <div class="fia-explain" aria-live="polite">
+        <div data-k="ia"><h3 data-i="f.l.ia">Inteligencia artificial</h3><p data-i="f.lx.ia">El paraguas general: cualquier sistema que hace tareas que normalmente necesitan inteligencia humana. Incluye también la robótica o los sistemas expertos.</p></div>
+        <div data-k="ml"><h3>Machine Learning</h3><p data-i="f.lx.ml">Sistemas que aprenden de los datos sin que nadie programe las reglas. Hay tres formas: <b>supervisado</b> (sabes la respuesta correcta), <b>no supervisado</b> (agrupa por parecido) y <b>por refuerzo</b> (prueba, error y recompensa).</p></div>
+        <div data-k="dl"><h3>Deep Learning</h3><p data-i="f.lx.dl">Sigue siendo Machine Learning, pero con una técnica concreta: <b>redes neuronales</b> de muchas capas, inspiradas en el cerebro. Funcionan muy bien con imágenes, audio y texto.</p></div>
+        <div data-k="gen"><h3 data-i="f.l.gen">IA generativa</h3><p data-i="f.lx.gen">También usa redes neuronales, pero su objetivo cambia: en vez de resolver una tarea fija, <b>crea algo nuevo</b> (texto, imágenes, código) a partir de lo que le pides. ChatGPT y Gemini son de aquí.</p></div>
+      </div>
+    </div>
+    <p class="fia-quote" data-i="f.lay.quote">Hoy, cuando decimos «IA», casi siempre (en el 99 % de los casos) hablamos de Machine Learning: sistemas que aprenden de los datos en lugar de seguir reglas escritas a mano.</p>
+    <div class="fia-duo">
+      <article><p class="kicker" data-i="f.nlp.k">Línea de trabajo 1</p><h3 data-i="f.nlp.t">Procesamiento del lenguaje (NLP)</h3><p data-i="f.nlp.p">Entender, extraer, transformar y generar texto en distintos idiomas. La forma más natural de hablar con una máquina.</p></article>
+      <article><p class="kicker" data-i="f.cv.k">Línea de trabajo 2</p><h3 data-i="f.cv.t">Visión por computador</h3><p data-i="f.cv.p">Reconocer, clasificar y detectar objetos en imágenes y vídeo, o crearlos y modificarlos.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Ingredientes ===== -->
+<section class="fia-sec" id="ingredientes">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.ing.title">La receta de un proyecto de IA</h2>
+    <p class="lead" data-i="f.ing.lead">No hay magia: cualquier proyecto necesita cuatro ingredientes, y dependen unos de otros.</p>
+    <div class="fia-ing">
+      <article class="i-out"><h3 data-i="f.i1.t">Objetivo</h3><p data-i="f.i1.p">Qué quieres conseguir y con qué métrica sabrás si funciona.</p></article>
+      <article class="i-data"><h3 data-i="f.i2.t">Datos</h3><p data-i="f.i2.p">El combustible. Estructurados (tablas, Excel, bases de datos) o no estructurados (texto, PDF, imágenes, audio).</p></article>
+      <article class="i-model"><h3 data-i="f.i3.t">Modelo</h3><p data-i="f.i3.p">La técnica que aprende de los datos. Con datos no estructurados, casi siempre redes neuronales.</p></article>
+      <article class="i-comp"><h3 data-i="f.i4.t">Computación</h3><p data-i="f.i4.p">El paraguas: servidores, nube y hardware para que todo funcione.</p></article>
+    </div>
+    <p class="fia-quote" data-i="f.ing.quote">Lo que más me ha marcado: se empieza por el objetivo, no por los datos. Sin una métrica clara no sabes si tu modelo aprende ni qué decidir después.</p>
+  </div>
+</section>
+
+<!-- ===== Tipos ===== -->
+<section class="fia-sec" id="tipos">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.typ.title">Tipos de IA</h2>
+    <p class="lead" data-i="f.typ.lead">Del presente al futuro, y dónde estamos ahora mismo.</p>
+    <ol class="fia-scale">
+      <li class="is-now"><span class="kicker" data-i="f.t.now">Hoy</span><h3 data-i="f.t1.t">IA estrecha</h3><p data-i="f.t1.p">Hace una sola tarea, pero perfecta. Como quien solo separa manzanas rojas de verdes. Ej.: un filtro de spam.</p></li>
+      <li class="is-now"><span class="kicker" data-i="f.t.now">Hoy</span><h3 data-i="f.t2.t">IA generativa</h3><p data-i="f.t2.p">La consultora creativa: te escribe el correo, pero lo envías tú. ChatGPT, Gemini, Midjourney.</p></li>
+      <li class="is-here"><span class="kicker" data-i="f.t.here">Estamos aquí: el puente</span><h3 data-i="f.t3.t">Agentes</h3><p data-i="f.t3.p">El asistente ejecutivo: cancela la reunión, avisa al equipo y lo hace todo él solo, usando herramientas.</p></li>
+      <li><span class="kicker" data-i="f.t.future">Futuro</span><h3 data-i="f.t4.t">IA general</h3><p data-i="f.t4.p">Aprendería y se adaptaría a cualquier tarea, como una persona media.</p></li>
+      <li><span class="kicker" data-i="f.t.scifi">Ciencia ficción</span><h3 data-i="f.t5.t">Superinteligencia</h3><p data-i="f.t5.p">Superaría a toda la humanidad junta. De momento, solo en las películas.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== IA aplicada ===== -->
+<section class="fia-sec" id="aplicada">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.app.title">IA aplicada</h2>
+    <p class="lead" data-i="f.app.lead">No es una solución única: se adapta a los datos y a los retos de cada sector.</p>
+    <div class="fia-apps">
+      <article><h3 data-i="f.a1.t">Salud</h3><p data-i="f.a1.p">Diagnóstico a partir de imágenes médicas y apoyo al triaje.</p></article>
+      <article><h3 data-i="f.a2.t">Coches autónomos</h3><p data-i="f.a2.p">Ver el entorno, detectar peatones y decidir en tiempo real.</p></article>
+      <article><h3 data-i="f.a3.t">Finanzas</h3><p data-i="f.a3.p">Detectar fraude entre millones de transacciones y trading algorítmico.</p></article>
+      <article><h3 data-i="f.a4.t">Entretenimiento</h3><p data-i="f.a4.p">Recomendaciones de Netflix o Spotify y asistentes como Siri o Alexa.</p></article>
+    </div>
+    <div class="chips fia-verbs"><span class="chip" data-i="f.v1">Acelerar</span><span class="chip" data-i="f.v2">Automatizar</span><span class="chip" data-i="f.v3">Acompañar</span></div>
+  </div>
+</section>
+
+<!-- ===== Para mí ===== -->
+<section class="fia-sec" id="para-mi">
+  <div class="wrap">
+    <article class="phd fia-me">
+      <div class="phd-spark" aria-hidden="true"></div>
+      <div class="phd-copy">
+        <p class="kicker" data-i="f.me.k">Y todo esto, ¿para qué?</p>
+        <h3 class="phd-title" data-i="f.me.t">Hablar el idioma de la IA</h3>
+        <p data-i="f.me.p">Vengo de la comunicación y mi doctorado va de IA y comunicación. Este curso me ha dado lo que me faltaba: el vocabulario técnico para entender cómo funcionan estas herramientas por dentro, una primera toma de contacto con Python, los datos y el Machine Learning, y un mapa claro para hacer de puente entre los equipos técnicos y los de comunicación.</p>
+      </div>
+      <ul class="mencion-list fia-me-list">
+        <li data-i="f.me.l1">Vocabulario técnico de IA</li>
+        <li data-i="f.me.l2">IA generativa con Gemini</li>
+        <li data-i="f.me.l3">Python, NumPy y Pandas</li>
+        <li data-i="f.me.l4">Primeros modelos de Machine Learning</li>
+        <li data-i="f.me.l5">Puente entre lo técnico y la comunicación</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ===== Diploma ===== -->
+<section class="training" id="diploma">
+  <div class="wrap">
+    <h2 class="h2" data-i="f.nav.cert">Diploma</h2>
+    <div class="books certs fia-cert">
+      <article class="book tilt">
+        <button class="book-cover cover-wide" type="button" data-open="certvass" aria-label="Ver diploma"><img src="../assets/work/cert-vass-01.webp" alt="Diploma de VASS University: Fundamentals AI, 90 horas" loading="lazy"></button>
+        <div class="book-body">
+          <p class="kicker" data-i="f.c.kicker">VASS University · con Lanbide y Fundación VASS · oct.–dic. 2026 · 90 horas</p>
+          <h3>Fundamentals AI (Ed. II)</h3>
+          <p data-i="f.c.p">Diploma de reconocimiento por la realización y el aprovechamiento del curso. Firmado por el Dr. Antonio Rueda Guglieri, director de VASS University.</p>
+          <div class="chips">
+            <button class="chip" type="button" data-open="certvass" data-i="res.cbtn">Ver diploma</button>
+            <a class="chip chip-pdf" href="../docs/Diploma-Fundamentals-AI-VASS.pdf" download data-pdf data-i="res.download">Descargar PDF</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Puerta al CV académico ===== -->
+<section class="swap-wrap" aria-label="CV académico">
+  <div class="wrap">
+    <a class="swap swap-acad" href="../cv-academico/#formacion" data-keep-lang>
+      <span class="swap-face" data-mini="grad" aria-hidden="true"></span>
+      <span class="swap-copy">
+        <span class="swap-k" data-i="f.swap.k">¿Quieres ver el resto de mi formación?</span>
+        <span class="swap-t" data-i="swap.acadT">Mi CV académico</span>
+        <span class="swap-p" data-i="swap.acadP">Doctorado, TFM, dos TFG explicados con sus datos y formación complementaria.</span>
+      </span>
+      <span class="swap-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p data-i="f.foot">© 2026 Iratxe Olaizola. Resumen escrito a partir de los materiales del curso, con ayuda de IA (Claude), y revisado por mí. El diploma se muestra sin datos personales.<br><span class="foot-small">Sin cookies ni analítica: la web solo guarda en tu navegador el idioma que eliges. Las fuentes se sirven desde esta web.</span></p>
+</footer>
+
+<!-- Compañera flotante -->
+<div class="buddy" id="buddy" aria-hidden="true">
+  <div class="bubble buddy-bubble hide"><span class="bubble-text"></span></div>
+  <div class="buddy-face" id="buddyAvatar"></div>
+</div>
+
+<!-- Visor de piezas -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-top">
+    <p id="lbTitle" class="lb-title"></p>
+    <p class="lb-count" id="lbCount"></p>
+    <button type="button" class="lb-close" aria-label="Cerrar">×</button>
+  </div>
+  <div class="lb-stage">
+    <button type="button" class="lb-nav lb-prev" aria-label="Anterior">‹</button>
+    <img id="lbImg" alt="">
+    <button type="button" class="lb-nav lb-next" aria-label="Siguiente">›</button>
+  </div>
+  <div class="lb-strip" id="lbStrip"></div>
+</div>
+
+<script src="../js/avatar.js?v=20261129"></script>
+<script src="../js/i18n.js?v=20261129"></script>
+<script>
+  /* Esta página usa su propio rotador y sus frases del avatar */
+  ['es', 'eu', 'en', 'sv'].forEach(l => { const d = I18N[l]; if (d.frot) d.arot = d.frot; if (d.flines) d.alines = Object.assign({}, d.alines, d.flines, { sec: d.flines.sec }); });
+</script>
+<script src="../js/main.js?v=20261129"></script>
+<script>
+  /* Capas de la IA: al tocar una capa se muestra su explicación */
+  (() => {
+    const panels = [...document.querySelectorAll('.fia-explain > div')];
+    const nests = [...document.querySelectorAll('.fia-nest')];
+    const show = k => { nests.forEach(n => n.classList.toggle('on', n.dataset.k === k)); panels.forEach(p => p.hidden = p.dataset.k !== k); };
+    nests.forEach(n => {
+      n.addEventListener('click', e => { e.stopPropagation(); show(n.dataset.k); });
+      n.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === n) { e.preventDefault(); e.stopPropagation(); show(n.dataset.k); } });
+    });
+    show('ml');
+  })();
+</script>
+</body>
+</html>

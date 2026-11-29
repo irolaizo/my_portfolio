@@ -31,7 +31,7 @@
     pride: ['pride'], gamenight: seq('gamenight', 2), sports: seq('sports', 10), tables: [...seq('tables', 20), ...seq('names', 3)],
     oppettider: seq('oppettider', 5), skattjakt: [...seq('skattjakt', 2), 'stopp-01'], pinkavatar: ['pinkavatar-01', ...seq('esmaker', 10)],
     tetris: ['tetris-01'], welcome: [...seq('valkommen', 2), 'promo-01', ...seq('flyer', 2)], regler: [...seq('regler', 2), 'info-01'],
-    edsbergs: seq('edsbergs', 10), icehotel: seq('icehotel', 4), certmicro: ['cert-micro'], certlanbide: ['cert-lanbide'], scuffers: seq('scuffers', 6), tfm: seq('tfm', 13)
+    edsbergs: seq('edsbergs', 10), icehotel: seq('icehotel', 4), certmicro: ['cert-micro'], certlanbide: ['cert-lanbide'], certvass: seq('cert-vass', 2), scuffers: seq('scuffers', 6), tfm: seq('tfm', 13)
   };
   const TRACK = [
     ['gamejam', 'gamejam-poster'], ['signals', 'signals-01'], ['stories', 'stories-06'], ['pride', 'pride'],
