@@ -774,3 +774,58 @@ window.I18N = {
     'a.path.t9h': 'Fundamentals AI · VASS University', 'a.path.t9': 'Kurs på 90 timmar med Lanbide och Fundación VASS: grunderna i AI, generativ AI, Python, data och maskininlärning.', 'a.path.seeSum': 'Se sammanfattningen'
   });
 })(window.I18N);
+
+/* ---------- Primer congreso: I Jornadas de Doctorado (CV académico, #congresos) ---------- */
+(function (I) {
+  I.es.g.jornadas = ['Mi primera comunicación en un congreso', 'I Jornadas de Doctorado · EHU · nov. 2026'];
+  I.eu.g.jornadas = ['Kongresu bateko nire lehen komunikazioa', 'I. Doktorego Jardunaldiak · EHU · 2026ko azaroa'];
+  I.en.g.jornadas = ['My first conference paper', '1st Doctoral Conference · EHU · Nov 2026'];
+  I.sv.g.jornadas = ['Min första konferenspresentation', 'Första doktorandkonferensen · EHU · nov. 2026'];
+  I.es.g.certjornadas = ['Certificado de la comunicación', 'I Jornadas de Doctorado · EHU · 2026'];
+  I.eu.g.certjornadas = ['Komunikazioaren ziurtagiria', 'I. Doktorego Jardunaldiak · EHU · 2026'];
+  I.en.g.certjornadas = ['Conference paper certificate', '1st Doctoral Conference · EHU · 2026'];
+  I.sv.g.certjornadas = ['Intyg för presentationen', 'Första doktorandkonferensen · EHU · 2026'];
+
+  Object.assign(I.eu, {
+    'a.res.lead': 'Doktoretza bat martxan, kongresu bateko lehen komunikazioarekin, MAL bat eta bi GrAL. Lau lan, oinarrian galdera bera dutenak: nola aldatzen diren hedabideak eta mundua kontatzeko modua.',
+    'a.talk.tag': 'nire lehen kongresua!',
+    'a.talk.kicker': 'Komunikazioa · Gizarte Zientzietako eta Komunikazioko I. Doktorego Jardunaldiak · EHU · 2026ko azaroaren 19a',
+    'a.talk.tr': 'IA sortzailearen integrazio pedagogikoa Espainiako Publizitate eta Harreman Publikoetako Graduan: metodo mistoko ikerketa baten diseinua',
+    'a.talk.p': 'Nire tesiaren diseinua aurkeztu nuen «Etorkizuneko ikerketa» jardunaldietan, gizarte digitalari eta IAri buruzko saioan. Hiru fase proposatzen ditut: irakaskuntza-gidak neure errubrika batekin aztertu, ikasle eta irakasleekin inkestak eta eztabaida-taldeak egin, eta proposamen didaktiko bat ikasgelan probatu, DigCompEdu esparrutzat hartuta.',
+    'a.talk.sub': 'Zuzendaria: Blanca Miguélez Juan. Doktoretzako bigarren urtea.',
+    'a.talk.cert': 'Ziurtagiria ikusi', 'a.talk.dlCert': 'Ziurtagiria deskargatu', 'a.talk.web': 'Jardunaldien egitaraua',
+    'a.talk.n1': '7tik 5', 'a.talk.s1': 'IA txertatu dutela dioten unibertsitate publikoetatik, gidetan esplizituki jasotzen dutenak',
+    'a.talk.n2': '123tik 8', 'a.talk.s2': 'sormen-ikasgaien gidek aipatzen dute IA, nahiz eta ikasgai horien % 80an irakasleek erabiltzen dutela dioten',
+    'a.talk.n3': '5etik 4', 'a.talk.s3': 'Valladolideko Unibertsitateko Publizitateko ikasleek IA erabili dutela diote',
+    'a.talk.src': 'Marko teorikoan aipatzen ditudan beste ikerketa batzuen datuak: Puntí Brun et al. (2026), López Alonso et al. (2026) eta Martín García et al. (2024).',
+    'a.path.t10h': 'Lehen kongresua · EHU', 'a.path.t10': 'Nire tesiaren diseinua aurkeztu nuen Gizarte Zientzietako eta Komunikazioko I. Doktorego Jardunaldietan (azaroaren 19an eta 20an).', 'a.path.seeTalk': 'Komunikazioa ikusi'
+  });
+  Object.assign(I.en, {
+    'a.res.lead': 'A PhD in progress, with its first conference paper, a master’s thesis and two bachelor’s theses. Four projects with one question underneath: how the media, and the way we tell the world, are changing.',
+    'a.talk.tag': 'my first conference!',
+    'a.talk.kicker': 'Paper · 1st Doctoral Conference in Social and Communication Sciences · EHU · 19 November 2026',
+    'a.talk.tr': 'Pedagogical integration of generative AI in the Advertising and Public Relations degree in Spain: designing a mixed-methods study',
+    'a.talk.p': 'I presented the design of my thesis at the conference “La investigación por venir” (Research to come), in the session on digital society and AI. I propose three phases: analysing course guides with my own rubric, running surveys and focus groups with students and lecturers, and testing a teaching proposal in the classroom, with DigCompEdu as the framework.',
+    'a.talk.sub': 'Supervised by Blanca Miguélez Juan. Second year of the PhD.',
+    'a.talk.cert': 'See the certificate', 'a.talk.dlCert': 'Download certificate', 'a.talk.web': 'Conference programme',
+    'a.talk.n1': '5 of 7', 'a.talk.s1': 'public universities that say they have adopted AI include it explicitly in their course guides',
+    'a.talk.n2': '8 of 123', 'a.talk.s2': 'creativity course guides mention AI, although lecturers say they use it in 80% of those courses',
+    'a.talk.n3': '4 of 5', 'a.talk.s3': 'Advertising students at the University of Valladolid say they have used AI',
+    'a.talk.src': 'Figures from other studies that I cite in my theoretical framework: Puntí Brun et al. (2026), López Alonso et al. (2026) and Martín García et al. (2024).',
+    'a.path.t10h': 'First conference · EHU', 'a.path.t10': 'I presented my thesis design at the 1st Doctoral Conference in Social and Communication Sciences (19–20 November).', 'a.path.seeTalk': 'See the paper'
+  });
+  Object.assign(I.sv, {
+    'a.res.lead': 'Doktorandstudier på gång, med en första konferenspresentation, en masteruppsats och två kandidatuppsatser. Fyra arbeten med samma grundfråga: hur medierna och sättet att berätta om världen förändras.',
+    'a.talk.tag': 'min första konferens!',
+    'a.talk.kicker': 'Presentation · Första doktorandkonferensen i samhälls- och kommunikationsvetenskap · EHU · 19 november 2026',
+    'a.talk.tr': 'Pedagogisk integrering av generativ AI i utbildningen i reklam och PR i Spanien: design av en studie med blandade metoder',
+    'a.talk.p': 'Jag presenterade designen av min avhandling på konferensen ”La investigación por venir” (Forskningen som kommer), i passet om det digitala samhället och AI. Jag föreslår tre faser: att analysera kursplaner med en egen bedömningsmatris, att göra enkäter och fokusgrupper med studenter och lärare, och att pröva ett didaktiskt förslag i klassrummet, med DigCompEdu som ramverk.',
+    'a.talk.sub': 'Handledare: Blanca Miguélez Juan. Andra året på forskarutbildningen.',
+    'a.talk.cert': 'Se intyget', 'a.talk.dlCert': 'Ladda ner intyget', 'a.talk.web': 'Konferensens program',
+    'a.talk.n1': '5 av 7', 'a.talk.s1': 'offentliga universitet som säger att de har infört AI tar upp det uttryckligen i sina kursplaner',
+    'a.talk.n2': '8 av 123', 'a.talk.s2': 'kursplaner i kreativitet nämner AI, fast lärarna säger att de använder det i 80 % av kurserna',
+    'a.talk.n3': '4 av 5', 'a.talk.s3': 'reklamstudenter vid universitetet i Valladolid säger att de har använt AI',
+    'a.talk.src': 'Siffror från andra studier som jag citerar i min teoretiska ram: Puntí Brun et al. (2026), López Alonso et al. (2026) och Martín García et al. (2024).',
+    'a.path.t10h': 'Första konferensen · EHU', 'a.path.t10': 'Jag presenterade designen av min avhandling på den första doktorandkonferensen i samhälls- och kommunikationsvetenskap (19–20 november).', 'a.path.seeTalk': 'Se presentationen'
+  });
+})(window.I18N);
