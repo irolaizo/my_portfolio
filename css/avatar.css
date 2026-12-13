@@ -65,3 +65,6 @@
 @media (prefers-reduced-motion: reduce) {
   .avatar-svg *, .pop, .nod { animation: none !important; }
 }
+
+/* volumen: sombra suave que despega a la caricatura del fondo */
+.avatar > .avatar-svg { filter: drop-shadow(0 8px 10px rgba(58, 20, 36, .16)); }

@@ -5,6 +5,7 @@
 (function () {
   const SKIN = '#F7D5C0', SKIN_SH = '#EDB9A0', HAIR = '#3A2018', HAIR_HI = '#6A3E2C', HAIR_DK = '#26130E';
   const IRIS = '#5B3423', INK = '#2A1610';
+  const FACE = 'M200 112 C256 112 292 152 292 212 C292 268 254 318 200 320 C146 318 108 268 108 212 C108 152 144 112 200 112Z';
   const GOWN = '#1E1C21', GOWN_HI = '#3B3840', GRAD = '#5FD790', TASSEL = '#B8BDC4'; // toga, brillo, verde Uniberdea (EHU) y borla gris (Ciencias de la Información)
   let uid = 0;
 
@@ -13,10 +14,10 @@
     <g class="eye eye-${id.slice(-1)}" data-eye="${id}" transform="translate(${cx} ${cy})">
       <g class="eye-open">
         <clipPath id="clip-${id}"><ellipse rx="17" ry="19"/></clipPath>
-        <ellipse rx="17" ry="19" fill="#fff"/>
+        <ellipse rx="17" ry="19" fill="url(#${id.slice(0, -1)}-sclera)"/>
         <g clip-path="url(#clip-${id})">
           <g class="iris">
-            <circle r="11.5" fill="${IRIS}"/>
+            <circle r="11.5" fill="url(#${id.slice(0, -1)}-iris)"/>
             <circle r="6" fill="#170c08"/>
             <circle cx="4" cy="-4.5" r="3.4" fill="#fff"/>
             <circle cx="-3.5" cy="3.5" r="1.5" fill="#fff" opacity=".8"/>
@@ -45,15 +46,41 @@
       <path d="M0 0h6v6H0z M6 6h6v6H6z" fill="#3B3537"/>
       <path d="M6 0 L9 0 L6 3z M0 6 L3 6 L0 9z M6 6 L3 6 L6 3z" fill="#3B3537"/>
     </pattern>
-    <radialGradient id="${p}-face" cx=".45" cy=".4" r=".7">
-      <stop offset="0" stop-color="#FBE2D2"/><stop offset="1" stop-color="${SKIN}"/>
+    <radialGradient id="${p}-face" cx=".4" cy=".36" r=".78">
+      <stop offset="0" stop-color="#FDE9DC"/><stop offset=".5" stop-color="${SKIN}"/><stop offset="1" stop-color="#E6AD93"/>
     </radialGradient>
+    <!-- volumen: luz desde arriba a la izquierda, sin tocar las formas -->
+    <linearGradient id="${p}-hair" x1="120" y1="70" x2="300" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#55301F"/><stop offset=".45" stop-color="${HAIR}"/><stop offset="1" stop-color="#22110B"/>
+    </linearGradient>
+    <linearGradient id="${p}-neck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98D73"/><stop offset=".55" stop-color="${SKIN_SH}"/>
+    </linearGradient>
+    <radialGradient id="${p}-ear" cx=".35" cy=".4" r=".7">
+      <stop offset="0" stop-color="${SKIN}"/><stop offset="1" stop-color="#D99C82"/>
+    </radialGradient>
+    <radialGradient id="${p}-sclera" cx=".5" cy=".62" r=".62">
+      <stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#E4DAD6"/>
+    </radialGradient>
+    <radialGradient id="${p}-iris" cx=".5" cy=".7" r=".6">
+      <stop offset="0" stop-color="#8A5A3C"/><stop offset="1" stop-color="${IRIS}"/>
+    </radialGradient>
+    <linearGradient id="${p}-cloth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity=".32"/><stop offset=".45" stop-color="#000" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".22"/>
+    </linearGradient>
+    <linearGradient id="${p}-clothR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity=".38"/><stop offset=".5" stop-color="#000" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".18"/>
+    </linearGradient>
+    <clipPath id="${p}-faceclip"><path d="${FACE}"/></clipPath>
+    <filter id="${p}-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="${p}-soft2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
   </defs>
 
   <g class="av-bob">
     <!-- pelo trasero -->
     <g class="hair-back">
-      <path d="M200 60 C118 58 68 118 74 196 C78 236 58 258 66 292 C72 318 52 338 60 368 C66 394 48 414 62 436 C78 456 110 452 126 434 C140 448 160 442 168 428 L232 428 C240 442 260 448 274 434 C290 452 322 456 338 436 C352 414 334 394 340 368 C348 338 328 318 334 292 C342 258 322 236 326 196 C332 118 282 58 200 60Z" fill="${HAIR}"/>
+      <path d="M200 60 C118 58 68 118 74 196 C78 236 58 258 66 292 C72 318 52 338 60 368 C66 394 48 414 62 436 C78 456 110 452 126 434 C140 448 160 442 168 428 L232 428 C240 442 260 448 274 434 C290 452 322 456 338 436 C352 414 334 394 340 368 C348 338 328 318 334 292 C342 258 322 236 326 196 C332 118 282 58 200 60Z" fill="url(#${p}-hair)"/>
       <g fill="none" stroke="${HAIR_HI}" stroke-width="4" stroke-linecap="round" opacity=".75">
         <path d="M88 280 C72 304 98 326 82 352 C70 372 92 392 80 416"/>
         <path d="M104 330 C92 352 112 372 100 398"/>
@@ -64,11 +91,13 @@
 
     <!-- cuerpo -->
     <g class="body">
-      <path d="M172 300 h56 v56 q-28 18 -56 0z" fill="${SKIN_SH}"/>
+      <path d="M172 300 h56 v56 q-28 18 -56 0z" fill="url(#${p}-neck)"/>
       <g class="fit-casual">
         <path d="M150 352 Q200 384 250 352 L262 470 H138Z" fill="#17131a"/>
         <path d="M36 470 C40 412 78 374 140 358 L170 350 L190 424 L178 470Z" fill="url(#${p}-hound)" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M36 470 C40 412 78 374 140 358 L170 350 L190 424 L178 470Z" fill="url(#${p}-cloth)"/>
         <path d="M364 470 C360 412 322 374 260 358 L230 350 L210 424 L222 470Z" fill="url(#${p}-hound)" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M364 470 C360 412 322 374 260 358 L230 350 L210 424 L222 470Z" fill="url(#${p}-clothR)"/>
         <path d="M170 350 L156 392 L184 404" fill="none" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
         <path d="M230 350 L244 392 L216 404" fill="none" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
         <circle cx="200" cy="452" r="4" fill="#FF8FB8" stroke="${INK}" stroke-width="2"/>
@@ -76,6 +105,7 @@
       <!-- toga de graduación -->
       <g class="fit-grad">
         <path d="M30 470 C34 408 78 372 146 354 Q200 386 254 354 C322 372 366 408 370 470Z" fill="${GOWN}" stroke="${INK}" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M30 470 C34 408 78 372 146 354 Q200 386 254 354 C322 372 366 408 370 470Z" fill="url(#${p}-cloth)"/>
         <path d="M162 352 Q200 380 238 352 L214 412 Q200 424 186 412Z" fill="#fff" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/>
         <g fill="none" stroke="${GOWN_HI}" stroke-width="3" stroke-linecap="round">
           <path d="M86 408 C92 430 96 450 94 470"/><path d="M110 396 C118 422 120 446 118 470"/>
@@ -89,15 +119,24 @@
     <!-- cabeza -->
     <g class="head">
       <g class="hair-side">
-        <path d="M112 196 C88 236 114 266 96 300 C82 326 106 348 90 376 C84 390 92 402 100 408 C120 392 126 368 118 344 C112 320 132 296 124 266 C118 244 130 226 124 206Z" fill="${HAIR}"/>
-        <path d="M288 196 C312 236 286 266 304 300 C318 326 294 348 310 376 C316 390 308 402 300 408 C280 392 274 368 282 344 C288 320 268 296 276 266 C282 244 270 226 276 206Z" fill="${HAIR}"/>
+        <path d="M112 196 C88 236 114 266 96 300 C82 326 106 348 90 376 C84 390 92 402 100 408 C120 392 126 368 118 344 C112 320 132 296 124 266 C118 244 130 226 124 206Z" fill="url(#${p}-hair)"/>
+        <path d="M288 196 C312 236 286 266 304 300 C318 326 294 348 310 376 C316 390 308 402 300 408 C280 392 274 368 282 344 C288 320 268 296 276 266 C282 244 270 226 276 206Z" fill="url(#${p}-hair)"/>
         <path d="M106 290 C96 310 112 330 100 352" fill="none" stroke="${HAIR_HI}" stroke-width="3" stroke-linecap="round" opacity=".7"/>
         <path d="M294 290 C304 310 288 330 300 352" fill="none" stroke="${HAIR_HI}" stroke-width="3" stroke-linecap="round" opacity=".7"/>
       </g>
-      <ellipse cx="108" cy="236" rx="12" ry="18" fill="${SKIN_SH}"/>
-      <ellipse cx="292" cy="236" rx="12" ry="18" fill="${SKIN_SH}"/>
+      <ellipse cx="108" cy="236" rx="12" ry="18" fill="url(#${p}-ear)"/>
+      <ellipse cx="292" cy="236" rx="12" ry="18" fill="url(#${p}-ear)"/>
       <circle cx="292" cy="256" r="4" fill="#FF8FB8" stroke="${INK}" stroke-width="1.5"/>
-      <path d="M200 112 C256 112 292 152 292 212 C292 268 254 318 200 320 C146 318 108 268 108 212 C108 152 144 112 200 112Z" fill="url(#${p}-face)"/>
+      <path d="${FACE}" fill="url(#${p}-face)"/>
+      <g class="shade" clip-path="url(#${p}-faceclip)" pointer-events="none">
+        <path d="M108 150 C150 120 250 110 300 160 L300 196 C250 150 160 150 108 200Z" fill="#B97561" opacity=".38" filter="url(#${p}-soft)"/>
+        <ellipse cx="200" cy="330" rx="92" ry="34" fill="#C98469" opacity=".35" filter="url(#${p}-soft)"/>
+        <ellipse cx="284" cy="232" rx="18" ry="70" fill="#C98469" opacity=".22" filter="url(#${p}-soft)"/>
+        <ellipse cx="150" cy="240" rx="16" ry="7" fill="#fff" opacity=".3" filter="url(#${p}-soft2)"/>
+        <ellipse cx="248" cy="244" rx="10" ry="5" fill="#fff" opacity=".2" filter="url(#${p}-soft2)"/>
+        <ellipse cx="203" cy="250" rx="5" ry="4" fill="#fff" opacity=".55" filter="url(#${p}-soft2)"/>
+        <ellipse cx="170" cy="168" rx="26" ry="10" fill="#fff" opacity=".28" filter="url(#${p}-soft2)"/>
+      </g>
 
       <g class="face">
         <ellipse class="cheek" cx="146" cy="262" rx="19" ry="11" fill="#F58E92" opacity=".45"/>
@@ -140,9 +179,10 @@
       </g>
 
       <g class="hair-front">
-        <path d="M228 92 C176 86 122 116 108 172 C98 214 110 250 100 290 C110 268 116 238 122 214 C128 182 152 156 188 146 C210 138 226 122 228 92Z" fill="${HAIR}"/>
-        <path d="M228 92 C272 96 302 132 300 184 C300 214 294 236 292 262 C286 236 284 214 278 196 C268 164 250 140 236 128 C230 118 228 106 228 92Z" fill="${HAIR}"/>
-        <path d="M112 168 C124 112 176 80 228 92 C284 96 304 140 300 184 C284 144 256 124 230 118 C200 126 156 140 112 168Z" fill="${HAIR}"/>
+        <path d="M228 92 C176 86 122 116 108 172 C98 214 110 250 100 290 C110 268 116 238 122 214 C128 182 152 156 188 146 C210 138 226 122 228 92Z" fill="url(#${p}-hair)"/>
+        <path d="M228 92 C272 96 302 132 300 184 C300 214 294 236 292 262 C286 236 284 214 278 196 C268 164 250 140 236 128 C230 118 228 106 228 92Z" fill="url(#${p}-hair)"/>
+        <path d="M112 168 C124 112 176 80 228 92 C284 96 304 140 300 184 C284 144 256 124 230 118 C200 126 156 140 112 168Z" fill="url(#${p}-hair)"/>
+        <path d="M136 146 C158 118 196 104 224 104" fill="none" stroke="#8A5640" stroke-width="10" stroke-linecap="round" opacity=".35" filter="url(#${p}-soft2)"/>
         <path d="M140 140 C160 116 196 104 222 104" fill="none" stroke="${HAIR_HI}" stroke-width="4" stroke-linecap="round"/>
         <path d="M122 190 C116 214 120 236 112 262" fill="none" stroke="${HAIR_HI}" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>
         <path d="M246 112 C272 124 288 150 292 178" fill="none" stroke="${HAIR_HI}" stroke-width="3.5" stroke-linecap="round" opacity=".8"/>
